@@ -1,1 +1,0 @@
-Welcome to the WebservicePOSTAndroidHttpURLConnection2016 wiki!
